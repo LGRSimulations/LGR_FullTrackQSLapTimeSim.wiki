@@ -1,6 +1,6 @@
 # Tyre Model Overview
 ## Description
-Our tyre model is based on the Pacejka 1989 "Magic Formula," a widely used semi-empirical model for simulating tyre forces. The model uses a base peak friction coefficient (base_mu) that represents the reference grip level for the tyre under standard conditions.
+Our tyre model is based on the Pacejka 1994 "Magic Formula," a widely used semi-empirical model for simulating tyre forces. The model uses a base peak friction coefficient (base_mu) that represents the reference grip level for the tyre under standard conditions.
 
 ### Formula
 Magic Formula: `F = D * sin(C * arctan(B * x - E * (B * x - arctan(B * x))))`
