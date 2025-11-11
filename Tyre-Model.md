@@ -36,7 +36,7 @@ Tyre Model Validation
 So effectively, how our tyre model works is
 1. Take a base mu, descriptive of conditions (of tyre properties and ambient temp at the time)
 2. Multiply by a lookup table giving us the peak force attainable for a given normal load (precalculated)
-3. We plug in that peak force into the pacejka 89' D variable, which is the peak factor because it directly sets the maximum value (the "peak") that the force curve can reach
+3. We plug in that peak force into the pacejka D variable, which is the peak factor because it directly sets the maximum value (the "peak") that the force curve can reach
 4. We tune the pacejka curves to make it descriptive of the TTC test data
 5. We now have a tyre model where we know the variables Slip Angle, Slip Ratio, Fy, Fx, Fz
 6. We also have room to sweep our base mu up and down to describe conditions, almost like a scaling factor
